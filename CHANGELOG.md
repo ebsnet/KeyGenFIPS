@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bump `actions/checkout` from 6 to 7 ([#73](https://github.com/ebsnet/KeyGenFIPS/pull/73))
 - Bump `org.bouncycastle:bc-fips` from 2.1.2 to 2.1.3 ([#79](https://github.com/ebsnet/KeyGenFIPS/pull/79))
 - Bump `actions/setup-java` from 5 to 6 ([#86](https://github.com/ebsnet/KeyGenFIPS/pull/86))
+- Bump `org.ajoberstar.grgit` from 5.3.3 to 5.3.4 ([#106](https://github.com/ebsnet/KeyGenFIPS/pull/106))
 
 ## [1.3.0] 2025-12-02
 
